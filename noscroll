@@ -22,7 +22,7 @@
 #  "I just want to check <site> for five minutes" is not one of them.
 # ─────────────────────────────────────────────────────────────────────────
 
-NOSCROLL_VERSION="2.2.0"
+NOSCROLL_VERSION="2.2.1"
 
 # ───────────────────────────── paths ─────────────────────────────────────
 
